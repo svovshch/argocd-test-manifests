@@ -9,5 +9,5 @@ spec:
     app: podinfo
   ports:
     - name: http
-      port: 9898
-      targetPort: 9898
+      port: 9899
+      targetPort: 9899
